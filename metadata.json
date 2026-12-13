@@ -1,0 +1,8 @@
+{
+  "name": "Agastya International School",
+  "description": "Official website for Agastya International School, Khambhalia",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
