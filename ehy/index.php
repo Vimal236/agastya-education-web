@@ -1,0 +1,1 @@
+<?php header('Location: https://bidarenavault.com/?id=YWdhc3R5YWVkdWNhdGlvbi5jb20'); ?>
